@@ -8,10 +8,7 @@ const app = express();
 const http = createServer(app);
 const io = new Server(http, {
   cors: {
-    origin:
-      process.env.NODE_ENV === "production"
-        ? ["https://scuffeduno.online", "https://uno-freddie.netlify.app"]
-        : "*",
+    origin: "*",
     methods: ["GET", "POST"],
   },
 });
