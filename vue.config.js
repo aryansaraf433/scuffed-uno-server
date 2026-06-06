@@ -2,6 +2,7 @@ const path = require("path");
 const CopyWebpackPlugin = require("copy-webpack-plugin");
 
 module.exports = {
+  publicPath: '/uno/',
   chainWebpack: (config) => {
     config.plugin("html").tap((args) => {
       args[0].title = "Scuffed Uno";
